@@ -410,6 +410,19 @@ textarea:focus{box-shadow:0 0 0 2px var(--key);}
 .tel:active{transform:scale(.98);}
 .tel svg{flex:none;width:19px;height:19px;}
 
+.foot{
+  margin:18px 4px 0;display:grid;gap:5px;
+  font-size:13.5px;line-height:1.55;color:var(--quiet);text-align:center;
+}
+.foot p{margin:0;}
+.foot .hub{
+  display:flex;align-items:center;justify-content:center;
+  margin-top:8px;min-height:46px;padding:10px 14px;
+  border-radius:14px;background:var(--fill);
+  color:var(--text);font-size:14.5px;font-weight:800;text-decoration:none;
+}
+.foot .hub:active{transform:scale(.985);}
+
 @media (min-width:760px){
   .wrap{max-width:560px;padding-top:calc(40px + env(safe-area-inset-top));}
   .hero h1{font-size:34px;}
@@ -476,6 +489,12 @@ textarea:focus{box-shadow:0 0 0 2px var(--key);}
       <span>대표번호 041-571-0001</span>
     </a>
   </section>
+
+  <footer class="foot">
+    <p>KT 제일서비스통신 신방점 · 충남 천안시 동남구 서부대로 245 (새말빌딩) 1층</p>
+    <p>월~토 10:00~19:30 · 일 10:30~19:00 · 041-571-0001</p>
+    <a class="hub" href="https://pickle.com/m/IfDibv4v2rQlvvcDT-YB-g">신방점 통합 허브 · 무료 도구 모음 열기</a>
+  </footer>
 
 </main>
 
